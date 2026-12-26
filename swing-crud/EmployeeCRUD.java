@@ -168,7 +168,7 @@ Class.forName("com.mysql.cj.jdbc.Driver");
 Connection connection;
 connection=DriverManager.getConnection("jdbc:mysql://localhost:3306/db_5_aug?allowPublicKeyRetrieval=true&useSSL=false","live_5_aug","live_5_aug");
 Statement statement;
-statement=connection.createStatement();
+statement=connection.createStatement(); 
 ResultSet resultSet;
 resultSet=statement.executeQuery("select employee.emp_id,employee.name,employee.date_of_birth,city.name as city_name,employee.gender,employee.salary from employee inner join city on employee.city_code=city.code order by employee.name");
 Employee employee;
